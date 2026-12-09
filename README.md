@@ -10,4 +10,4 @@ The team boards:
 - Bob: https://dummyjson.com/todos
 - Carol: https://api.github.com/repos/pigeonprojectdev/team-board-demo/issues
 
-You have 1 hour. Use any tools you like. At the end, show us what you built.
+Get started. Use any tools you like.
